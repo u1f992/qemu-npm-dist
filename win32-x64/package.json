@@ -1,0 +1,31 @@
+{
+  "name": "@vivliostyle/qemu-win32-x64",
+  "version": "10.2.2",
+  "description": "Pre-built QEMU x86_64 system emulator for Windows x64",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "preferUnplugged": true,
+  "files": [
+    "bin",
+    "share",
+    "index.js",
+    "index.d.ts"
+  ],
+  "license": "GPL-2.0",
+  "scripts": {
+    "build": "bash build.sh"
+  }
+}

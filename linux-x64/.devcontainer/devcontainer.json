@@ -1,0 +1,7 @@
+{
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "workspaceFolder": "/workspaces/qemu-npm-dist",
+  "workspaceMount": "source=${localWorkspaceFolder}/..,target=/workspaces/qemu-npm-dist,type=bind"
+}
